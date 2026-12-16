@@ -45,7 +45,7 @@ Here are some ideas to get you started:
 
 <div align="center">
   <a href="https://open.spotify.com/user/Z.">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31eu2miff72oknemxqavxcr7expm" alt="Spotify recently played"  />
+    <img src="![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31eu2miff72oknemxqavxcr7expm&count=10&width=1000)" alt="Spotify recently played"  />
   </a>
 </div>
 
